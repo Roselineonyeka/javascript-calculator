@@ -1,0 +1,181 @@
+body {
+    margin: 0;
+    background: #1f2937;
+    min-height: 100vh;
+    font-family: Arial;
+    overflow-x: hidden;
+}
+
+.maindiv {
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.calculator {
+    width: 90%;
+    max-width: 320px;
+    background: #111827;
+    padding: 20px;
+    border-radius: 15px;
+    margin:0 auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    /* box-sizing: border-box;*/
+}
+
+#screen {
+    background: #1A1A1A;
+    border-radius: 10px;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+#formula {
+    color: #CD853F;
+    font-size: 18px;
+    text-align: right;
+    min-height: 24px;
+}
+
+#display {
+    color: #00ff99;
+    font-size: 32px;
+    text-align: right;
+    min-height: 40px;
+}
+/*#display {
+  background: #000;
+  color: #00ff99;
+  font-size: 32px;
+  padding: 20px;
+  text-align: right;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  overflow-x: auto;
+}*/
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+button {
+    height: 70px; /* fixed height */
+    padding: 20px;
+    border: none;
+    border-radius: 50px;
+    font-size: 22px;
+    cursor: pointer;
+    text-align: center;
+    background: #374151;
+    /*background: blue;*/
+    color: white;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #4b5563;
+}
+
+#equals {
+    background: orange;
+    color: white;
+}
+#add,
+#subtract,
+#multiply,
+#divide {
+    font-size: 32px;
+    text-align: center;
+    color: #CD853F; /* SaddleBrown */
+}
+#decimal{
+    font-size:32px;
+    text-align:center;
+}
+#clear {
+    background: crimson;
+}
+.developerName{
+    display: block;
+    justify-content: center;
+    text-align:center;
+    color: white;
+    /*line-height:0.7;*/
+    margin-top: 20px;
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+    .calculator {
+        width: 100%;
+        margin:0 auto;
+        max-width: 450px;
+        padding: 24px;
+
+    }
+    .maindiv{
+        width:100%;
+    }
+    button {
+        height: 65px;
+        font-size: 20px;
+    }
+
+    #display {
+        font-size: 28px;
+    }
+
+    #formula {
+        font-size: 16px;
+    }
+}
+
+/* Phones */
+@media (max-width: 480px) {
+    body {
+        padding: 0px;
+        margin:0;
+
+    }
+    .maindiv{
+        width:100%;
+        margin:0;
+    }
+    .calculator {
+        margin:0 auto;
+        width: 100%;
+        padding: 15px;
+    }
+
+    .buttons {
+        gap: 10px;
+    }
+
+    button {
+        height: 55px;
+        font-size: 18px;
+        border-radius: 40px;
+    }
+
+    #display {
+        font-size: 24px;
+        min-height: 35px;
+    }
+
+    #formula {
+        font-size: 14px;
+        min-height: 20px;
+    }
+
+    #add,
+    #subtract,
+    #multiply,
+    #divide,
+    #decimal {
+        font-size: 26px;
+    }
+}
